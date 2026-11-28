@@ -1,6 +1,8 @@
 # World news, 28 November 2026 — one image
 
-[![make.fun reward](https://make.fun/badge/news-image-20261128/jinsw96/news-image-20261128/reward.svg)](https://make.fun/c/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/jinsw96/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/jinsw96/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 An entry for make.fun's daily world-news image contest: one 1024x1024 picture that
 sums up the news of Saturday 28 November 2026.
